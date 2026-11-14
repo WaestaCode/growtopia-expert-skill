@@ -1,6 +1,6 @@
 # Crime Wave & Crimefighting
 
-Source: Growtopia Wiki — Guide:Villains, Crimefighting Rules, Superpower Card, Crime Wave, Superhero Uniform, H.R. Geiger, Leveling. Snapshot 2026-11-14. Raw: `wiki/Guide_Villains.md`, `wiki/Superpower_Card.md`.
+Source: Growtopia Wiki — Guide:Villains, Crimefighting Rules, Superpower Card, Crime Wave, Superhero Uniform, H.R. Geiger, Leveling. Snapshot 2026-11-14. Raw: `wiki/guides/Villains.md`, `wiki/items/S.md`.
 
 ## Getting a fight
 

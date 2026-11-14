@@ -1,6 +1,6 @@
 # Content license
 
-The files in `references/`, `wiki/` and `SKILL.md` contain text adapted from the
+The files in `references/`, `wiki/`, `data/` and `SKILL.md` contain text adapted from the
 **Growtopia Wiki** (https://growtopia.fandom.com), written by its contributors.
 
 That content is licensed under the

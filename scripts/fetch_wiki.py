@@ -5,6 +5,7 @@ Usage:
     python scripts/fetch_wiki.py OUT_DIR "Guide:Surgery" "Guide:Startopia" ...
     python scripts/fetch_wiki.py OUT_DIR --from-file pages.txt
     python scripts/fetch_wiki.py OUT_DIR --guides        # every page in the Guide: namespace
+    python scripts/fetch_wiki.py OUT_DIR --all           # full dump -> raw_ns0.jsonl, raw_ns112.jsonl, titles.txt
 
 Redirects are followed. Each page is saved as OUT_DIR/<Title_With_Underscores>.txt.
 Then run scripts/clean_wikitext.py OUT_DIR wiki/ to refresh the markdown mirror.
@@ -39,6 +40,28 @@ def guide_titles():
         cont = d["continue"]
 
 
+def dump_namespace(ns, path):
+    """Bulk-download every non-redirect page of a namespace (50 per request) to JSONL."""
+    cont, n = {}, 0
+    with open(path, "w", encoding="utf-8") as out:
+        while True:
+            d = api({"action": "query", "generator": "allpages", "gapnamespace": ns, "gaplimit": 50,
+                     "gapfilterredir": "nonredirects", "prop": "revisions|categories", "rvprop": "content|timestamp",
+                     "rvslots": "main", "cllimit": "max", **cont})
+            for p in d.get("query", {}).get("pages", {}).values():
+                if "revisions" in p:
+                    r = p["revisions"][0]
+                    out.write(json.dumps({"title": p["title"], "ts": r.get("timestamp"),
+                                          "cats": [c["title"][9:] for c in p.get("categories", [])],
+                                          "text": r["slots"]["main"]["*"]}, ensure_ascii=False) + "\n")
+                    n += 1
+            if "continue" not in d:
+                break
+            cont = d["continue"]
+            time.sleep(0.2)
+    print(f"namespace {ns}: {n} pages -> {path}")
+
+
 def safe_name(title):
     return re.sub(r"[^A-Za-z0-9]+", "_", title)
 
@@ -49,7 +72,22 @@ def main():
     ap.add_argument("titles", nargs="*")
     ap.add_argument("--from-file")
     ap.add_argument("--guides", action="store_true")
+    ap.add_argument("--all", action="store_true",
+                    help="dump every article and guide to OUT_DIR/raw_ns0.jsonl + raw_ns112.jsonl and write OUT_DIR/titles.txt")
     a = ap.parse_args()
+
+    if a.all:
+        os.makedirs(a.out_dir, exist_ok=True)
+        files = []
+        for ns in (0, 112):
+            path = os.path.join(a.out_dir, f"raw_ns{ns}.jsonl")
+            dump_namespace(ns, path)
+            files.append(path)
+        with open(os.path.join(a.out_dir, "titles.txt"), "w", encoding="utf-8") as fh:
+            for path in files:
+                for line in open(path, encoding="utf-8"):
+                    fh.write(json.loads(line)["title"] + "\n")
+        return
 
     titles = list(a.titles)
     if a.from_file:

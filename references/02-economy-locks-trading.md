@@ -29,7 +29,7 @@ My First World Lock (free, untradeable) · Emerald Lock (200 Emerald Shards; +10
 Keyhole colors: green = you own it, empty = you have access, red = no access.
 
 ## Growtopia Store (gems)
-Packs referenced across this skill: World Lock 2,000 · Vending Machine 8,000 · DigiVend Machine 12,000 (or upgrade Vending for 4,000) · Surgical Kit 12,000 · Master Surgeon's Tool Bag 45,000 · Surgery Starter Pack 5,000 · Crime Wave 5,000 · Galactic Goodies 15,000 · Chemsynth Pack 10,000 · Builder's Lock 50,000. Prices change; see `wiki/Growtopia_Store.md` for the full catalogue snapshot.
+Packs referenced across this skill: World Lock 2,000 · Vending Machine 8,000 · DigiVend Machine 12,000 (or upgrade Vending for 4,000) · Surgical Kit 12,000 · Master Surgeon's Tool Bag 45,000 · Surgery Starter Pack 5,000 · Crime Wave 5,000 · Galactic Goodies 15,000 · Chemsynth Pack 10,000 · Builder's Lock 50,000. Prices change; see `wiki/items/G.md` for the full catalogue snapshot.
 
 ## Item Of The Month → Item Of The Season
 - IOTM started 2017-03-02 (100,000 gems), 200,000 from July 2017, 350,000 from Jan 2021. Notables: Royal Lock (Jul 2017), MAGPLANT 5000 (Feb 2018), Rayman's Fist.
@@ -56,7 +56,7 @@ Monthly battle pass with free + royal tracks. Points: Biweekly Quests 300 · Dai
 - DigiVend (2020-01-02, Store Wars): shows the global average price; chains with **Vending Hub – Checkout Counter**.
 
 ## Sales-Man (dial 53785)
-Exchanges: Caduceus → surgery items · Wolf Tickets → WOLFWORLD items · Zombie Brains → Zombie Defense items · Mac n' Cheese Stars → cooking items · Buckazoids → Startopia items · 100 DL → BGL. Buying anything may also give Buddy Balloon, Sales Shades, Sales-Man Standee, Super Stylish Black Hair or Showman's Mustache. Unreachable during a zombie apocalypse. Full price lists: surgery & startopia files, `wiki/Sales_Man.md`.
+Exchanges: Caduceus → surgery items · Wolf Tickets → WOLFWORLD items · Zombie Brains → Zombie Defense items · Mac n' Cheese Stars → cooking items · Buckazoids → Startopia items · 100 DL → BGL. Buying anything may also give Buddy Balloon, Sales Shades, Sales-Man Standee, Super Stylish Black Hair or Showman's Mustache. Unreachable during a zombie apocalypse. Full price lists: surgery & startopia files, `wiki/items/S.md`.
 
 ## Locke the Traveling Salesman
 Appears twice a month for 24 h (10 minutes per world). Sells items for WL/DL, e.g. Soul Stone (30 WL, max 3), Harmonic Lock (10 DL). Lock-Bot (summoned with a Lock-Bot Remote, 10 WL) is the "always available" counterpart.

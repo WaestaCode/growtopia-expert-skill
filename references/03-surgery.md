@@ -1,6 +1,6 @@
 # Surgery (Surg)
 
-Source: Growtopia Wiki — Guide:Surgery, Caduceus, Surg-E, Daily Challenges, Role Up!/Surgeon. Snapshot 2026-11-14. Raw page: `wiki/Guide_Surgery.md`.
+Source: Growtopia Wiki — Guide:Surgery, Caduceus, Surg-E, Daily Challenges, Role Up!/Surgeon. Snapshot 2026-11-14. Raw page: `wiki/guides/Surgery.md`.
 
 ## History
 
@@ -184,7 +184,7 @@ Earlier milestone (2019): Dr. title originally for 5,000 surgeries (Train-E excl
 - Levels 1→50. Cured-patient requirement: `P = 30·L² − 30·L − 40`. Upgrade cost in WLs: 10 (1→2), 20, 20, 30, 30, 40, 40, 50, 50, 50 (10→11), 60, 60, 70… up to 130 (49→50).
 - Perk highlights: Lv3→4 maladies need 1 fewer Scalpel at Auto Station; Lv4→5 Auto Station cures Chaos & Broken Heart; Lv6→7 Brainworms & Moldy Guts; Lv7→8 one fewer Stitches; Lv8→9 Fatty Liver, Ecto-Bones, Lupus; Lv11→12 Ecto-Bones needs 1 fewer Splint.
 - Hospital-exclusive drops (Operating Table Surg-Bot): Aura of Zen, OmriTheBest's Brain.
-- Full 50-level table: `wiki/Guide_Surgery.md`.
+- Full 50-level table: `wiki/guides/Surgery.md`.
 
 ## Daily Challenge — Doctor's Duel points
 Massive Trauma 250 · Brain Tumor (deep inside) 220 · Serious Trauma 200 · Serious Head Injury 180 · Run Over by a Truck 160 · Appendicitis 140 · Damaged Spine / Swallowed a WL / Liver Infection 120 · Kidney Failure 90 · Heart Attack 85 · Lung Tumor / Nose Job 60 · Broken Arm / Leg 50 · Monkey Flu 40 · Turtle / Bird Flu 30 · existing condition +5 · **−1 per tool used or skill fail**.

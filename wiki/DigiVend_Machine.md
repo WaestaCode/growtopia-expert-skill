@@ -1,7 +1,0 @@
-{{Item|Get with the times and go digital! This wired vending machine can connect its contents to Vending Hubs AND the multiversal economy, providing a unified shopping expert along with price checks to help you sell your goods! All that, and still no human-related hassie! Use your wrench on this to stock it with an item and set a price in World Locks. Other players buy from it! Only works in World-Locked worlds.|Wind}}
-{{RecipeStore|DigiVend Machine|12,000|G|Get with the times and go digital! This wired vending machine can connect its contents to Vending Hubs AND the multiversal economy, providing a unified shopping expert along with price checks to help you sell your goods! All that, and still no human-related hassle! Use your wrench on this to stock it with an item and set a price in World Locks. Other players buy from it! Only works in World-Locked worlds.}}
-DigiVend Machine is a foreground vending machine that was added on January 2, 2020 as part of the Store Wars update.
-==Function==
-It serves the same functionality of a Vending Machine, however, it displays an estimate average price of an item with data coming from all trades across the game. Moreover, a row of DigiVend Machines can all be connected using a Vending Hub - Checkout Counter, the player can access the whole row/column of DigiVend Machines without wrenching one-by-one
-==Trivia==
-*You can upgrade a Vending Machine to a DigiVend Machine for 4,000 gems.

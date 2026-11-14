@@ -26,7 +26,7 @@ Rewards: Munchin' Straw (Lv1) · Beat-root Block (Lv3, trees rarity 1–20) · F
 
 ## Builder
 Quests: build/break 1,000 blocks; build/break 15,000 rarity; submit 200 of a block; build 50 of a block.
-Rewards (crafted in a Chemical Combiner after the level): Yellow Hardhat (Lv1) · **Unstable Tesseract** (Lv3: 50 Bio-Waste + 50 Space Rock + 50 Aquamarine Stone) · Stone Gargoyle Wings (Lv4) · Anomalizing **Elegant** Trowel / Cultivator / Bone Saw / Scanner (Lv5) · **Gaia's Beacon** (Lv6: 100 Primordial Ooze + 15 Starship Packing Crate + 50 Electrical Power Cube) · Elegant Scythe / Anomarod / Hammer / Rolling Pin (Lv7) · Heart of Gaia (Lv8: 100 Naval Mine + 100 Operating Theater Lamp + 100 Strawberry Block) · more at Lv9–10 (see `wiki/Role_Up_Builder.md`).
+Rewards (crafted in a Chemical Combiner after the level): Yellow Hardhat (Lv1) · **Unstable Tesseract** (Lv3: 50 Bio-Waste + 50 Space Rock + 50 Aquamarine Stone) · Stone Gargoyle Wings (Lv4) · Anomalizing **Elegant** Trowel / Cultivator / Bone Saw / Scanner (Lv5) · **Gaia's Beacon** (Lv6: 100 Primordial Ooze + 15 Starship Packing Crate + 50 Electrical Power Cube) · Elegant Scythe / Anomarod / Hammer / Rolling Pin (Lv7) · Heart of Gaia (Lv8: 100 Naval Mine + 100 Operating Theater Lamp + 100 Strawberry Block) · more at Lv9–10 (see `wiki/items/R.md`).
 Note: Gaia's Beacon + Unstable Tesseract = the famous **"gaut"** farming combo.
 
 ## Surgeon

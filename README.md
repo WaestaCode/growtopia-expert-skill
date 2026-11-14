@@ -19,12 +19,14 @@
 | 🎣 **Activities** | Fishing, cooking, chemsynth, ghosts, Geiger, pet battles, WOLFWORLD, Carnival & Ringmaster rings, Growganoth, 9 Legendary Quests, Crazy Jim, Ancestral artifacts, guilds, Seasonal Clash, g-Virus, Growch |
 | 📅 **Events** | Annual + monthly calendar, Daily Challenges |
 | 💬 **Commands & slang** | Every chat command, mods, punishments, community abbreviations (EN + TR) |
-| 📚 **Wiki mirror** | 172 cleaned Growtopia Wiki pages for anything not in the curated files, with an index linking back to the source |
+| 🎁 **Gachas & boxes** | Every gacha, box, chest, crate, cracker, hamper and pack with how to get it and **everything it can drop** |
+| 🔎 **Every item** | The **entire Growtopia Wiki** (~8,570 articles + 38 guides, templates expanded): recipe, splice, rarity, obtain method, description, history for any item |
+| 🔁 **Reverse drop index** | "What comes out of X?" for 260+ sources — containers, providers, events, Growganoth, Star Voyages, surgery… |
 
 ```
 growtopia-expert/
-├── SKILL.md                 ← entry point (routing table + quick facts)
-├── references/              ← curated, fact-checked guides
+├── SKILL.md                    ← entry point (routing table + quick facts)
+├── references/                 ← curated, fact-checked guides
 │   ├── 01-core-basics.md
 │   ├── 02-economy-locks-trading.md
 │   ├── 03-surgery.md
@@ -33,10 +35,18 @@ growtopia-expert/
 │   ├── 06-roles.md
 │   ├── 07-activities.md
 │   ├── 08-events.md
-│   └── 09-commands-mods-slang.md
-├── wiki/                    ← raw wiki mirror (CC BY-SA) + INDEX.md
-├── scripts/                 ← refresh tooling (fetch + clean)
-└── evals/test-prompts.md    ← sanity-check questions with expected answers
+│   ├── 09-commands-mods-slang.md
+│   ├── 10-gachas-boxes-packs.md  ← generated: every container + contents
+│   └── 11-item-lookup.md         ← how to search the database
+├── data/
+│   ├── item-index.tsv          ← one line per item: file, type, how to obtain
+│   └── drop-sources.md         ← source → items it drops
+├── wiki/
+│   ├── items/A.md … Z.md, 0-9.md  ← every wiki article (CC BY-SA)
+│   ├── guides/                 ← every Guide: page
+│   └── INDEX.md
+├── scripts/                    ← fetch → render → build pipeline
+└── evals/test-prompts.md       ← sanity-check questions with expected answers
 ```
 
 ## Install
@@ -50,15 +60,17 @@ git clone https://github.com/WaestaCode/growtopia-expert-skill ~/.claude/skills/
 
 **Claude.ai / Desktop:** zip the folder and upload it under *Settings → Capabilities → Skills*.
 
-Then just ask: *"How do I fix Massive Trauma?"*, *"Which deck beats Dragon Hand?"*, *"Tool order for Cryonite Crisis?"*, *"Kaç WL bir BGL eder?"*
+Then just ask: *"How do I fix Massive Trauma?"*, *"Which deck beats Dragon Hand?"*, *"Tool order for Cryonite Crisis?"*, *"What can drop from a Golden Party-In-A-Box?"*, *"How do I make a Steel Table?"*, *"Kaç WL bir BGL eder?"*
 
 ## Refreshing the data
 
 ```bash
-python scripts/fetch_wiki.py raw/ --guides            # every Guide: page
-python scripts/fetch_wiki.py raw/ "Guide:Surgery" "Star Fuel"
-python scripts/clean_wikitext.py raw/ wiki/
+python scripts/fetch_wiki.py raw/ --all                                   # bulk wikitext of every page (~2 min)
+python scripts/render_wiki.py raw/titles.txt raw/rendered.jsonl           # templates expanded (~30-60 min, resumable)
+python scripts/build_database.py raw/raw_ns0.jsonl raw/raw_ns112.jsonl raw/rendered.jsonl .
 ```
+
+Single pages: `python scripts/fetch_wiki.py raw/ "Guide:Surgery" "Star Fuel"` and `python scripts/clean_wikitext.py raw/ out/`.
 
 ## Accuracy policy
 
@@ -86,6 +98,7 @@ The skill explains mechanics and strategy only. It refuses help with hacks, bots
 - **Crime Wave:** Kart kuralları, element döngüsü (Ice ▶ Fire ▶ Muscle ▶ Lightning ▶ Ice), tüm kartlar ve her kötü karakter için kazanan deste.
 - **Startopia:** Gemi seviyeleri, 12 Star Tool, 50+ görevin alet sırası, Star Fuel maliyetleri, Growlactus ve ödüller.
 - **Ekonomi:** WL / DL / BGL, kilitler, vending, trade limitleri, kurallar ve dolandırıcılık uyarıları.
+- **Tüm eşyalar:** Wiki'nin tamamı (~8.570 sayfa) içinde — herhangi bir eşyanın tarifi, splice'ı, nasıl alındığı; her gacha / kutu / sandık / pack'ten neler çıkabildiği.
 - **Diğer:** Roller, balıkçılık, yemek, chemsynth, hayaletler, Geiger, pet battle, WOLFWORLD, Carnival, Growganoth, Legendary Quest'ler, etkinlik takvimi, komutlar.
 
 **Kurulum (Claude Code):**

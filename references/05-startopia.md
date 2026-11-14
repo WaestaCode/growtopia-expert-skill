@@ -1,6 +1,6 @@
 # Startopia (Star Voyages)
 
-Source: Growtopia Wiki — Guide:Startopia, Star Fuel, Growlactus, Buckazoid, Startopia 2.0 (update), Role Up!/Star Captain. Snapshot 2026-11-14. Raw: `wiki/Guide_Startopia.md`.
+Source: Growtopia Wiki — Guide:Startopia, Star Fuel, Growlactus, Buckazoid, Startopia 2.0 (update), Role Up!/Star Captain. Snapshot 2026-11-14. Raw: `wiki/guides/Startopia.md`.
 
 ## History
 - **2018-07-01** Startopia update: Galactic Goodies pack (15,000 gems: 25 Star Fuel + 5 of each of the 12 Star Tools). Sectors Alpha → Beta → Delta → Epsilon → Galactic Nexus → Growlactus.

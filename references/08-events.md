@@ -48,7 +48,7 @@ Each day one role (Farmer, Builder, Surgeon, Fishing, Chef, Star Captain) gets +
 
 ## Daily Challenges
 - Every ~25 h a random 2-hour challenge; top 5 win prizes (since Feb 2024 all contributors get something). Guild version since *Challengers Approach!* (2019-10-09). Challenge Board / Challenge Ledger show standings (updates every 20 s).
-- Examples: **Doctor's Duel** (surgery points, −1 per tool — table in `03-surgery.md`), **Malady Mash**, **Carnie Contest** (top 3 ⇒ Ring Of Savings), **Chef Showdown** (top 3 ⇒ Master Chef's Oven), fishing, farming, villain, star-voyage, geiger contests. Full list: `wiki/Daily_Challenges.md`.
+- Examples: **Doctor's Duel** (surgery points, −1 per tool — table in `03-surgery.md`), **Malady Mash**, **Carnie Contest** (top 3 ⇒ Ring Of Savings), **Chef Showdown** (top 3 ⇒ Master Chef's Oven), fishing, farming, villain, star-voyage, geiger contests. Full list: `wiki/items/D.md`.
 
 ## Seasonal Clash / Grow Events
 See `07-activities.md` — 4-month clashes with monthly Fri–Mon Grow Events.

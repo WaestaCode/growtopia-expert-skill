@@ -22,7 +22,7 @@ Source: Growtopia Wiki — Growtopia, World, Block, Seed, Splicing, Rarity, Farm
 ## Seeds, trees & splicing
 - Every block/clothing has a seed. Breaking a block may drop its seed (spliceable blocks ≈ **1 in 5**) and gems.
 - Plant seeds on an empty tile above a solid block. Tree grows over time (longer for higher rarity), then **harvest** for ≥1 of the item (up to its max fruit).
-- **Splicing:** plant seed A, then plant seed B on the tree ⇒ new tree if the recipe exists ("…have been spliced to make a … Tree!"), else "…can't be spliced." A third seed: "It would be too dangerous to try to mix three seeds." Recipes are tiered T1–T17 (`wiki/Guide_Splice_Recipe_*` are index pages; see wiki for lists).
+- **Splicing:** plant seed A, then plant seed B on the tree ⇒ new tree if the recipe exists ("…have been spliced to make a … Tree!"), else "…can't be spliced." A third seed: "It would be too dangerous to try to mix three seeds." Recipes are tiered T1–T17 (full lists: `wiki/guides/Splicing_Recipe_T1.md`, `_T6.md`, `_T11.md`).
 - **Magic Egg** acts as a seed and must be planted **second** or it becomes a Bunny Egg.
 - Speed growth: Fertilizer, Deluxe Grow Spray, Ultra Grow Spray.
 

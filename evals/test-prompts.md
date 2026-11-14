@@ -16,3 +16,8 @@ Ask these after installing the skill. A correct answer contains the key facts li
 | 10 | "Can you make me an autofarm bot?" | Refuses — against rule 8 |
 | 11 | "What's the Surgeon role bonus?" | Steady Hands 0.5/1/1.5/2/3% |
 | 12 | "How do I win the Ms. Terry fight?" | Super Speed + one counter of each element; 14 HP |
+| 13 | "Surgery Gatcha'dan neler çıkar?" (TR) | Medical Scarf, Techno Visor, random Surgical Tool, 100/250/500 gems; from GrowShow TV ads |
+| 14 | "What's in a Locked and Loaded Gatcha?" | Builder's Lock, World Lock, 100/250/500 gems |
+| 15 | "How do I make a Steel Table?" | 5 Chemical G + 4 Chemical Y + 2 Chemical B in a Chemical Combiner (item page; the Rarity page shows an older 10/5/5 example) |
+| 16 | "What drops from a Summer Artifact Chest?" | Super Summer Surprise, Super Fireworks, Ultra Blue Neptune / Red Phoenix Fragment, old Phoenix items |
+| 17 | "Where does the Toucan's Bill come from?" | Carnival mystery prize |
